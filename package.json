@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/josefinemargrethe/rest_friends#readme",
   "devDependencies": {
-    "minify": "^4.1.3"
+    "minify": "^15.3.1"
   }
 }
